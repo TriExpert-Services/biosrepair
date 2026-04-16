@@ -1,0 +1,43 @@
+# BIOS Repair Cloud - Dependencies
+# Core API Framework
+fastapi==0.109.2
+uvicorn[standard]==0.27.1
+python-multipart==0.0.9
+
+# Data Processing
+pydantic==2.6.1
+pydantic-settings==2.1.0
+
+# Firmware Parsing
+uefi_firmware_parser @ git+https://github.com/theopolis/uefi-firmware-parser.git@master
+edk2-pytool-library @ git+https://github.com/tianocore/edk2-pytool-library.git@master
+
+# File Operations
+python-magic==0.4.27
+archive-file==1.0.4
+
+# Database (SQLite for simplicity, can upgrade to PostgreSQL)
+sqlalchemy==2.0.25
+aiosqlite==0.19.0
+
+# Caching
+redis==5.0.1
+
+# Utilities
+httpx==0.26.0
+aiofiles==23.2.1
+structlog==24.1.0
+
+# Validation & Security
+python-dotenv==1.0.1
+bcrypt==4.1.2
+passlib==1.7.4
+
+# Testing
+pytest==8.0.0
+pytest-asyncio==0.23.4
+httpx==0.26.0
+
+# CLI Client
+click==8.1.7
+rich==13.7.0
